@@ -113,3 +113,8 @@ dist
 .yarn/unplugged
 .yarn/build-state.yml
 .pnp.*
+
+# Firebase config (holds an API key) and Android build output
+google-services.json
+GoogleService-Info.plist
+android/app/build/
