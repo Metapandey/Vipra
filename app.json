@@ -1,4 +1,20 @@
 {
-  "name": "Vipra",
-  "displayName": "Vipra"
+  "expo": {
+    "name": "Vipra",
+    "slug": "vipra",
+    "version": "1.0.0",
+    "userInterfaceStyle": "light",
+    "updates": { "enabled": false },
+    "ios": { "bundleIdentifier": "com.vipra.app", "supportsTablet": true },
+    "android": {
+      "package": "com.vipra",
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ]
+    },
+    "web": { "bundler": "metro" }
+  }
 }
